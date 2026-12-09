@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGB Game Over</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button class="settings-button" id="settingsButton" aria-label="Open settings">
+        <span>⚙</span>
+    </button>
+
+    <aside class="settings-panel" id="settingsPanel">
+        <div class="panel-header">
+            <h2>SETTINGS</h2>
+            <button id="closePanel">✕</button>
+        </div>
+
+        <div class="setting-group">
+            <h3>TEXT COLOR</h3>
+
+            <label class="option">
+                <input type="radio" name="textColor" value="rgb" checked>
+                <span>RGB Animation</span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="textColor" value="custom">
+                <span>Custom Color</span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="textColor" value="default">
+                <span>Default</span>
+            </label>
+
+            <div class="color-picker">
+                <label for="customColor">Choose Color</label>
+                <input type="color" id="customColor" value="#00d9ff">
+            </div>
+        </div>
+
+        <div class="setting-group">
+            <h3>BACKGROUND</h3>
+
+            <label class="option">
+                <input type="radio" name="background" value="dark" checked>
+                <span>Dark</span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="background" value="gradient">
+                <span>Gradient</span>
+            </label>
+
+            <label class="option">
+                <input type="radio" name="background" value="grid">
+                <span>Gaming Grid</span>
+            </label>
+        </div>
+
+        <p class="panel-footer">RGB GAME OVER · v1.0</p>
+    </aside>
+
+    <main class="container">
+        <h1 class="game-over">GAME OVER</h1>
+
+        <div class="power-control">
+            <span class="power-label">RGB POWER</span>
+
+            <button class="power-switch" id="powerSwitch"
+                aria-label="Toggle RGB lighting" aria-pressed="false">
+                <span class="switch-circle"></span>
+            </button>
+        </div>
+
+        <p class="status" id="status">SYSTEM OFFLINE</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
